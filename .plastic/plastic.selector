@@ -1,0 +1,3 @@
+repository "Dungeon_Of_System/Dungeon_Of_System@18968173965446@cloud"
+  path "/"
+    smartbranch "/main"

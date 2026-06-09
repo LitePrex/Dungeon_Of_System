@@ -1,0 +1,327 @@
+fileFormatVersion: 2
+guid: 0c627dc86f8cc1c419831f45930b2cd0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1358813261493353454
+    second: barista_sprite_sheet_character_poses-removebg-preview_0
+  - first:
+      213: 4418525620806606706
+    second: barista_sprite_sheet_character_poses-removebg-preview_1
+  - first:
+      213: -8887035844017295052
+    second: barista_sprite_sheet_character_poses-removebg-preview_2
+  - first:
+      213: 4235487181873715042
+    second: barista_sprite_sheet_character_poses-removebg-preview_3
+  - first:
+      213: -4625980718361241915
+    second: barista_sprite_sheet_character_poses-removebg-preview_4
+  - first:
+      213: -5360245782568580374
+    second: barista_sprite_sheet_character_poses-removebg-preview_5
+  - first:
+      213: 3787329518181329629
+    second: barista_sprite_sheet_character_poses-removebg-preview_6
+  - first:
+      213: -1618615637812427922
+    second: barista_sprite_sheet_character_poses-removebg-preview_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 182
+        width: 64
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebb66746797bd210800000000000000
+      internalID: 1358813261493353454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 182
+        width: 56
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fd32b44a1c15d30800000000000000
+      internalID: 4418525620806606706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 182
+        width: 50
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4317f234cf7eaa480800000000000000
+      internalID: -8887035844017295052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 183
+        width: 52
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2679d4eb62977ca30800000000000000
+      internalID: 4235487181873715042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 11
+        width: 59
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c69540db073dcfb0800000000000000
+      internalID: -4625980718361241915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 11
+        width: 52
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeac63d4cd49c95b0800000000000000
+      internalID: -5360245782568580374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 11
+        width: 49
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddaac82712c4f8430800000000000000
+      internalID: 3787329518181329629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barista_sprite_sheet_character_poses-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 11
+        width: 60
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e634c4837a58989e0800000000000000
+      internalID: -1618615637812427922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3310a43f3a5d69940b3d3063d3f1fee7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      barista_sprite_sheet_character_poses-removebg-preview_0: 1358813261493353454
+      barista_sprite_sheet_character_poses-removebg-preview_1: 4418525620806606706
+      barista_sprite_sheet_character_poses-removebg-preview_2: -8887035844017295052
+      barista_sprite_sheet_character_poses-removebg-preview_3: 4235487181873715042
+      barista_sprite_sheet_character_poses-removebg-preview_4: -4625980718361241915
+      barista_sprite_sheet_character_poses-removebg-preview_5: -5360245782568580374
+      barista_sprite_sheet_character_poses-removebg-preview_6: 3787329518181329629
+      barista_sprite_sheet_character_poses-removebg-preview_7: -1618615637812427922
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
